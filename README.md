@@ -23,3 +23,13 @@ Pages 配置为 Deploy from a branch、main、/(root)。
 ## 验证
 49 张新增图片已逐张验证选中、生成海报及独立接收端恢复；52 个图片 ID 唯一；回礼换图、相册上传、手机宽度布局及模拟微信保存弹层通过。
 微信内访问、长按保存和朋友圈压缩后识码仍需要真机确认。
+
+## 图解米白技能卡独立预览
+
+新预览：https://lhhttt-sudo.github.io/tara-preview/skill-visuals/
+
+该入口基于来信版 7678d2848ac21d3f87d96da5f5637b1878f6d72a，接入用户已确认的十五张主题卡。源码提交 3f4ed2eace553a8a6a5c1e15e82817cb13c15baf，私有仓库评审 PR #5。
+
+页面、十五张 WebP 卡图和版本清单位于 skill-visuals/；52 张换图素材与来信、回礼保留。根目录预览保持不变。新入口的草稿独立存储。
+
+更新该入口时，请同步整个构建目录，包含 assets/skill-cards/。version.json 用于核对当前预览的源码版本与资源数量。

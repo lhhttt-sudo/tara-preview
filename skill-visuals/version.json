@@ -1,0 +1,70 @@
+{
+  "name": "Tara 图解米白技能卡独立预览",
+  "sourceCommit": "3f4ed2eace553a8a6a5c1e15e82817cb13c15baf",
+  "baseCommit": "7678d2848ac21d3f87d96da5f5637b1878f6d72a",
+  "htmlBlob": "ede741e5da94618d5e1bc59036e8c4e437594640",
+  "skillVisuals": 15,
+  "existingGalleryImages": 52,
+  "assets": [
+    {
+      "path": "assets/skill-cards/tara-knowledge.webp",
+      "blob": "75e86ce63022f9525ebdf06530ab3491d68c8eab"
+    },
+    {
+      "path": "assets/skill-cards/tara-portfolio.webp",
+      "blob": "475b621601642b31688007a49135259fc74ede8c"
+    },
+    {
+      "path": "assets/skill-cards/tara-subtitles.webp",
+      "blob": "92e07c3c2ba9ad6b85049e218b256d18633ed7b8"
+    },
+    {
+      "path": "assets/skill-cards/tara-solo-trip.webp",
+      "blob": "d8b3a17b33081821f003add75f91a764c1466968"
+    },
+    {
+      "path": "assets/skill-cards/tara-meet-people.webp",
+      "blob": "566ae7529e756d6ff7c4f4a959ccf8c90ba2646b"
+    },
+    {
+      "path": "assets/skill-cards/tara-resume.webp",
+      "blob": "468dd759017cd9a21b8a709d62b3b0d5fed5e648"
+    },
+    {
+      "path": "assets/skill-cards/tara-tomato-eggs.webp",
+      "blob": "aed0c8281e75a3415988c130bca79638ec60cbcf"
+    },
+    {
+      "path": "assets/skill-cards/tara-balcony.webp",
+      "blob": "90403bf94618a38a4c35e2e431905e25ce5333ee"
+    },
+    {
+      "path": "assets/skill-cards/tara-werewolf.webp",
+      "blob": "4ab68b998898e5c49209d01b2811d4ec0a73136a"
+    },
+    {
+      "path": "assets/skill-cards/tara-small-talk.webp",
+      "blob": "cb0a46b92b6d525080f0d898115acf8b3430b142"
+    },
+    {
+      "path": "assets/skill-cards/tara-campus-dating.webp",
+      "blob": "ce5adcb7cc5651b0ed2d16d94fed9875a052b7e7"
+    },
+    {
+      "path": "assets/skill-cards/tara-visa.webp",
+      "blob": "bc8848bbdd279c8c8e41eaac3b8bc36132db00ed"
+    },
+    {
+      "path": "assets/skill-cards/tara-first-internship.webp",
+      "blob": "ab536e1baa8ad13307e303f9e8c1f5918c930a34"
+    },
+    {
+      "path": "assets/skill-cards/tara-sleep.webp",
+      "blob": "862d74ad54da27420cb9fc48d236ca19850cb3b0"
+    },
+    {
+      "path": "assets/skill-cards/tara-tarot.webp",
+      "blob": "3551cc37b176a06c0be168bc65f7505abd57b813"
+    }
+  ]
+}
